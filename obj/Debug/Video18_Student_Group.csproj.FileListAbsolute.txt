@@ -1,0 +1,13 @@
+C:\Visual tasks\Video17_Student_Group\bin\Debug\Video17_Student_Group.exe.config
+C:\Visual tasks\Video17_Student_Group\bin\Debug\Video17_Student_Group.exe
+C:\Visual tasks\Video17_Student_Group\bin\Debug\Video17_Student_Group.pdb
+C:\Visual tasks\Video17_Student_Group\obj\Debug\Video18_Student_Group.csproj.AssemblyReference.cache
+C:\Visual tasks\Video17_Student_Group\obj\Debug\Video17_Student_Group.exe.config
+C:\Visual tasks\Video17_Student_Group\obj\Debug\Video17_Student_Group.Delete.resources
+C:\Visual tasks\Video17_Student_Group\obj\Debug\Video17_Student_Group.Form1.resources
+C:\Visual tasks\Video17_Student_Group\obj\Debug\Video17_Student_Group.Properties.Resources.resources
+C:\Visual tasks\Video17_Student_Group\obj\Debug\Video17_Student_Group.Update.resources
+C:\Visual tasks\Video17_Student_Group\obj\Debug\Video18_Student_Group.csproj.GenerateResource.cache
+C:\Visual tasks\Video17_Student_Group\obj\Debug\Video18_Student_Group.csproj.CoreCompileInputs.cache
+C:\Visual tasks\Video17_Student_Group\obj\Debug\Video17_Student_Group.exe
+C:\Visual tasks\Video17_Student_Group\obj\Debug\Video17_Student_Group.pdb
